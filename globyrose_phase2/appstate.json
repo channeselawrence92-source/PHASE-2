@@ -1,0 +1,43 @@
+{
+  "Renters": [
+    {
+      "Id": "2449604f-6ab7-4404-83c9-76ba29db8039",
+      "Name": "Jane Doe",
+      "ContactInfo": "jane@example.com",
+      "BoothNumber": 1,
+      "Rate": 500,
+      "BillingFrequency": "Monthly",
+      "StartDate": "2025-08-04T12:31:54.8993667-04:00",
+      "PaymentHistory": [
+        {
+          "Id": "7b95af9b-e076-414b-8eb9-f4400f047a49",
+          "RenterId": "2449604f-6ab7-4404-83c9-76ba29db8039",
+          "Amount": 500,
+          "PaidDate": "2025-09-04T12:31:54.8994441-04:00",
+          "Method": "Cash",
+          "Notes": "First month payment"
+        }
+      ]
+    }
+  ],
+  "Expenses": [
+    {
+      "Id": "0a4e9ed9-be0c-4656-8e0f-5cbc9a9871cc",
+      "Category": "Utilities",
+      "Amount": 200,
+      "DueDate": "2025-10-14T12:31:54.8996072-04:00",
+      "IsPaid": false,
+      "Vendor": "City Electric"
+    }
+  ],
+  "ComplianceItems": [
+    {
+      "Id": "a18e6a1a-e71f-4494-b523-d2e85f174b5d",
+      "Type": "Business License",
+      "Notes": "Annual renewal",
+      "IssueDate": "2024-11-04T12:31:54.899676-05:00",
+      "ExpirationDate": "2025-11-04T12:31:54.8996841-05:00",
+      "IsValid": true
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+C:\Users\CHANN\OneDrive\Desktop\SalonManager_Phase2_NET6\bin\Debug\net6.0\SalonManager_Phase2_NET6.exe
+C:\Users\CHANN\OneDrive\Desktop\SalonManager_Phase2_NET6\bin\Debug\net6.0\SalonManager_Phase2_NET6.deps.json
+C:\Users\CHANN\OneDrive\Desktop\SalonManager_Phase2_NET6\bin\Debug\net6.0\SalonManager_Phase2_NET6.runtimeconfig.json
+C:\Users\CHANN\OneDrive\Desktop\SalonManager_Phase2_NET6\bin\Debug\net6.0\SalonManager_Phase2_NET6.dll
+C:\Users\CHANN\OneDrive\Desktop\SalonManager_Phase2_NET6\bin\Debug\net6.0\SalonManager_Phase2_NET6.pdb
+C:\Users\CHANN\OneDrive\Desktop\SalonManager_Phase2_NET6\obj\Debug\net6.0\SalonManager_Phase2_NET6.csproj.AssemblyReference.cache
+C:\Users\CHANN\OneDrive\Desktop\SalonManager_Phase2_NET6\obj\Debug\net6.0\SalonManager_Phase2_NET6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\CHANN\OneDrive\Desktop\SalonManager_Phase2_NET6\obj\Debug\net6.0\SalonManager_Phase2_NET6.AssemblyInfoInputs.cache
+C:\Users\CHANN\OneDrive\Desktop\SalonManager_Phase2_NET6\obj\Debug\net6.0\SalonManager_Phase2_NET6.AssemblyInfo.cs
+C:\Users\CHANN\OneDrive\Desktop\SalonManager_Phase2_NET6\obj\Debug\net6.0\SalonManager_Phase2_NET6.csproj.CoreCompileInputs.cache
+C:\Users\CHANN\OneDrive\Desktop\SalonManager_Phase2_NET6\obj\Debug\net6.0\SalonManager_Phase2_NET6.dll
+C:\Users\CHANN\OneDrive\Desktop\SalonManager_Phase2_NET6\obj\Debug\net6.0\refint\SalonManager_Phase2_NET6.dll
+C:\Users\CHANN\OneDrive\Desktop\SalonManager_Phase2_NET6\obj\Debug\net6.0\SalonManager_Phase2_NET6.pdb
+C:\Users\CHANN\OneDrive\Desktop\SalonManager_Phase2_NET6\obj\Debug\net6.0\SalonManager_Phase2_NET6.genruntimeconfig.cache
+C:\Users\CHANN\OneDrive\Desktop\SalonManager_Phase2_NET6\obj\Debug\net6.0\ref\SalonManager_Phase2_NET6.dll
